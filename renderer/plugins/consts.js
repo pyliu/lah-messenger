@@ -29,6 +29,8 @@ const DEPT_CODE_MAP = Object.entries(DEPT_NAME_MAP).reduce((acc, [key, value]) =
   return acc;
 }, {});
 
+const LAH_API_PREFIX = "/LAH-API/v1";
+
 export default {
   DEPARTMENTS,
   DEPT_NAME_MAP,
@@ -145,32 +147,32 @@ export default {
   },
   API: {
     XLSX: {
-      LANDING: "/api/xlsx/landing.php",
-      USER_IMPORT: "/api/import_user_xlsx.php",
+      LANDING: `${LAH_API_PREFIX}/xlsx/landing.php`,
+      USER_IMPORT: `${LAH_API_PREFIX}/import_user_xlsx.php`,
     },
     JSON: {
-      QUERY: "/api/query_json_api.php",
-      PREFETCH: "/api/prefetch_json_api.php",
-      STATS: "/api/stats_json_api.php",
-      SWITCH: "/api/switch_json_api.php",
-      USER: "/api/user_json_api.php",
-      MSSQL: "/api/mssql_json_api.php",
-      LXHWEB: "/api/lxhweb_json_api.php",
-      AUTH: "/api/auth_json_api.php",
-      IP: "/api/ip_json_api.php",
-      SYSTEM: "/api/system_json_api.php",
-      NOTIFICATION: "/api/notification_json_api.php",
+      QUERY: `${LAH_API_PREFIX}/query_json_api.php`,
+      PREFETCH: `${LAH_API_PREFIX}/prefetch_json_api.php`,
+      STATS: `${LAH_API_PREFIX}/stats_json_api.php`,
+      SWITCH: `${LAH_API_PREFIX}/switch_json_api.php`,
+      USER: `${LAH_API_PREFIX}/user_json_api.php`,
+      MSSQL: `${LAH_API_PREFIX}/mssql_json_api.php`,
+      LXHWEB: `${LAH_API_PREFIX}/lxhweb_json_api.php`,
+      AUTH: `${LAH_API_PREFIX}/auth_json_api.php`,
+      IP: `${LAH_API_PREFIX}/ip_json_api.php`,
+      SYSTEM: `${LAH_API_PREFIX}/system_json_api.php`,
+      NOTIFICATION: `${LAH_API_PREFIX}/notification_json_api.php`,
     },
     FILE: {
-      LOAD: "/api/load_file_api.php",
-      EXPORT: "/api/export_file_api.php",
-      XLSX: "/api/export_xlsx_api.php",
-      TXT: "/api/export_tmp_txt.php",
-      CSV: "/api/export_tmp_csv.php",
-      DATA: "/api/export_txt_data.php",
-      PHOTO: "/api/upload_user_photo.php",
-      IMAGE: "/api/upload_image.php",
-      BASE64: "/api/base64_image_convert.php",
+      LOAD: `${LAH_API_PREFIX}/load_file_api.php`,
+      EXPORT: `${LAH_API_PREFIX}/export_file_api.php`,
+      XLSX: `${LAH_API_PREFIX}/export_xlsx_api.php`,
+      TXT: `${LAH_API_PREFIX}/export_tmp_txt.php`,
+      CSV: `${LAH_API_PREFIX}/export_tmp_csv.php`,
+      DATA: `${LAH_API_PREFIX}/export_txt_data.php`,
+      PHOTO: `${LAH_API_PREFIX}/upload_user_photo.php`,
+      IMAGE: `${LAH_API_PREFIX}/upload_image.php`,
+      BASE64: `${LAH_API_PREFIX}/base64_image_convert.php`,
     },
   },
   EVENT: {
